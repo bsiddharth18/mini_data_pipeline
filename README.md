@@ -45,8 +45,8 @@ This project helped me understand data flow step by step.
 * VS code
 
 ## 🚀 Future Improvements:
-Config-based schema rules
-Logging system
-Database integration
-Folder auto-processing'
+Config-based schema rules, 
+Logging system, 
+Database integration, 
+Folder auto-processing
 
