@@ -50,3 +50,7 @@ Logging system,
 Database integration, 
 Folder auto-processing
 
+## Conclusion:
+\This project helped me understand how real data pipelines work behind the scenes. Instead of relying on high-level libraries, I focused on building each stage step by step — extraction, cleaning, transformation, analysis, and output generation.
+
+Through this project, I learned how to handle messy real-world data, apply business rules, and design modular, reusable pipeline components. This gave me a strong foundation in data processing logic and ETL-style workflow design.
